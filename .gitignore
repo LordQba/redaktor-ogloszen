@@ -1,0 +1,11 @@
+# Lokalne środowisko Pythona
+.venv/
+
+# Pliki tworzone przez interpreter
+__pycache__/
+*.py[cod]
+
+# Lokalna konfiguracja, np. OPENAI_API_KEY
+.env
+.env.*
+!.env.example
